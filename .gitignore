@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Environment secrets
+.env
+**/.env
+
+# Node
+node_modules/
+dist/
+frontend/.vite/
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Local database files
+*.db
+*.sqlite3
