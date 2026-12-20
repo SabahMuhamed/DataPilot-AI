@@ -12,11 +12,14 @@ app = FastAPI(
     version="0.1.0",
 )
 
+
 allowed_origins = [
     FRONTEND_URL,
+    "https://data-pilot-ai-snowy.vercel.app",
     "http://127.0.0.1:5173",
     "http://localhost:5173",
 ]
+
 
 # Allow Vite development frontend from private LAN addresses.
 lan_origin_regex = (
@@ -27,6 +30,7 @@ lan_origin_regex = (
     r"172\.(1[6-9]|2\d|3[01])\.\d{1,3}\.\d{1,3}"
     r"):5173$"
 )
+
 
 app.add_middleware(
     CORSMiddleware,
